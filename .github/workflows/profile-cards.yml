@@ -1,3 +1,4 @@
+
 name: Profile Summary Cards
 
 on:
@@ -14,8 +15,11 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    environment: SUMMARY_GITHUB_TOKEN
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
