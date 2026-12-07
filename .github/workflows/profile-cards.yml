@@ -2,8 +2,11 @@ name: Profile Summary Cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day at midnight UTC
-  workflow_dispatch:       # lets you run it manually
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
