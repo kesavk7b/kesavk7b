@@ -1,97 +1,213 @@
 <!-- 🌊 ANIMATED HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00F7FF&height=200&section=header&text=Kesava%20Bharathi&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%203%20Years%20Experience&descAlignY=55&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:00F7FF&height=240&section=header&text=Kesava%20Bharathi&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%203%2B%20Years%20Experience&descAlignY=58&descSize=18" alt="header" />
 
 <!-- ⌨️ TYPING ANIMATION -->
-
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kesava+Bharathi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;3%2B+Years+of+Experience+%F0%9F%9A%80;Building+Modern+Web+Applications;Always+Learning+%26+Growing+%E2%9C%A8" alt="Typing Animation" />
+  <a href="https://github.com/kesavk7b">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kesava+Bharathi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;3%2B+Years+of+Experience+%F0%9F%9A%80;Building+Modern+Web+Applications;Always+Learning+%26+Growing+%E2%9C%A8" alt="Typing Animation" />
+  </a>
 </p>
 
-<h2 align="center">💻 Full Stack Developer | 3 Years of Experience</h2>
-
 <p align="center">
-<a href="https://github.com/kesavk7b">
-<img src="https://komarev.com/ghpvc/?username=kesavk7b&label=Profile%20Views&color=00F7FF&style=for-the-badge" alt="Profile Views" />
-</a>
+  <img src="https://komarev.com/ghpvc/?username=kesavk7b&label=Profile%20Views&color=00F7FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/kesavk7b?label=Followers&style=for-the-badge&color=00F7FF&labelColor=0F2027&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/kesavk7b?label=Stars&style=for-the-badge&color=00F7FF&labelColor=0F2027&logo=github" alt="Stars" />
 </p>
 
-👨‍💻 About Me
-👋 Hi, I'm Kesava Bharathi.
-💼 Full Stack Developer with 3 years of professional experience.
-🌐 Passionate about building modern and responsive web applications.
-💻 Experienced in frontend development and web technologies.
-⚡ Love solving problems and creating useful digital solutions.
-🌱 Always exploring new technologies and improving my skills.
-🤝 Open to collaboration and exciting opportunities.
-🛠️ Tech Stack
-🌐 Frontend Development
+<p align="center">
+  <a href="https://www.linkedin.com/in/kesavabharathi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/kesavk7b"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-00F7FF?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="60%">
+
+- 👋 Hi, I'm **Kesava Bharathi**
+- 💼 Full Stack Developer with **3 years** of professional experience
+- 🌐 Passionate about building modern, responsive web applications
+- ⚡ I love solving problems and creating useful digital products
+- 🌱 Always exploring new technologies and sharpening my skills
+- 🤝 Open to collaboration and exciting opportunities
+
+</td>
+<td width="40%" align="center">
+
+```js
+const kesava = {
+  role: "Full Stack Developer",
+  experience: "3+ years",
+  location: "Chennai, India 🇮🇳",
+  focus: ["Web Apps", "Clean UI", "Performance"],
+  currentlyLearning: "Something new every day",
+  openToWork: true,
+};
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+> ✏️ Remove or add icons below so they match what you actually use. Full icon list: [skillicons.dev](https://skillicons.dev)
+
+**🌐 Frontend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Frontend Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap" alt="Frontend" />
 </p>
 
-⚙️ Development Tools
+**⚙️ Backend & Database**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend" />
 </p>
 
-📊 GitHub Statistics
+**🧰 Tools**
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kesavk7b&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kesavk7b&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Tools" />
 </p>
 
-🔥 GitHub Contribution Streak
+---
+
+## 📊 GitHub Statistics
+
+<!--
+  These cards are generated by GitHub Actions (see .github/workflows/profile-cards.yml)
+  so they never break from rate limits like github-readme-stats.vercel.app does.
+-->
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=kesavk7b&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" alt="GitHub Streak" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Used Languages" />
 </p>
 
-🐍 Contribution Snake Animation
-
 <p align="center">
-<img src="https://raw.githubusercontent.com/kesavk7b/kesavk7b/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" />
 </p>
 
-🚀 Featured Projects
+### 🔥 Contribution Streak
 
 <p align="center">
-<a href="https://github.com/kesavk7b?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-00F7FF?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+  <img src="https://streak-stats.demolab.com?user=kesavk7b&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" alt="GitHub Streak" />
 </p>
 
-<!-- Add your actual projects below -->
-
-🌟 Project 1 – Add your best project description.
-🚀 Project 2 – Add another interesting project.
-💡 Project 3 – Showcase your best work.
-🌐 Connect With Me
+### 📈 Contribution Graph
 
 <p align="center">
-<a href="https://github.com/kesavk7b">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/kesavabharathi/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+  <img src="https://ghchart.rshah.org/00F7FF/kesavk7b" alt="Contribution Chart" width="95%" />
 </p>
 
-💬 Developer Quote
+### 🐍 Contribution Snake
 
 <p align="center">
-<i>"Great things are built one line of code at a time."</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kesavk7b/kesavk7b/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kesavk7b/kesavk7b/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/kesavk7b/kesavk7b/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+> ✏️ Replace the placeholders below with your real repositories.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌟 Project One
+Short description of what it does and who it's for.
+
+`React` `Node.js` `MongoDB`
+
+[🔗 Repo](https://github.com/kesavk7b) · [🌍 Live Demo](#)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Project Two
+Short description of the problem it solves.
+
+`JavaScript` `CSS` `API`
+
+[🔗 Repo](https://github.com/kesavk7b) · [🌍 Live Demo](#)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💡 Project Three
+Short description of the idea behind it.
+
+`HTML` `Tailwind` `React`
+
+[🔗 Repo](https://github.com/kesavk7b) · [🌍 Live Demo](#)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Project Four
+Short description of your best work.
+
+`TypeScript` `Express` `MySQL`
+
+[🔗 Repo](https://github.com/kesavk7b) · [🌍 Live Demo](#)
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/kesavk7b?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-00F7FF?style=for-the-badge&logo=github&logoColor=black" alt="Repositories" />
+  </a>
+</p>
+
+---
+
+## 🌱 Currently
+
+<details>
+<summary><b>👀 Click to see what I'm up to</b></summary>
+<br>
+
+- 🔭 Working on: *your current project*
+- 📚 Learning: *your current learning topic*
+- 🎯 Goal: *your goal for this year*
+- 💬 Ask me about: **React, JavaScript, Web Development**
+
+</details>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/kesavk7b"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kesavabharathi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=00F7FF&center=true&vCenter=true&width=600&lines=%22Great+things+are+built+one+line+of+code+at+a+time.%22;%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22" alt="Quote" />
 </p>
 
 <h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
 
-<p align="center">
-⭐ Feel free to explore my repositories and connect with me!
-</p>
+<p align="center">⭐ Feel free to explore my repositories and connect with me!</p>
 
 <!-- 🌊 ANIMATED FOOTER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:203A43,100:0F2027&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:203A43,100:0F2027&height=120&section=footer" alt="footer" />
