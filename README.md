@@ -1,10 +1,10 @@
 <!-- 🌊 ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:00F7FF&height=240&section=header&text=Kesava%20Bharathi&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%203%2B%20Years%20Experience&descAlignY=58&descSize=18" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:00F7FF&height=240&section=header&text=Kesavabharathi&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%203%2B%20Years%20Experience&descAlignY=58&descSize=18" alt="header" />
 
 <!-- ⌨️ TYPING ANIMATION -->
 <p align="center">
   <a href="https://github.com/kesavk7b">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kesava+Bharathi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;3%2B+Years+of+Experience+%F0%9F%9A%80;Building+Modern+Web+Applications;Always+Learning+%26+Growing+%E2%9C%A8" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kesavabharathi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;3%2B+Years+of+Experience+%F0%9F%9A%80;Building+Modern+Web+Applications;Always+Learning+%26+Growing+%E2%9C%A8" alt="Typing Animation" />
   </a>
 </p>
 
