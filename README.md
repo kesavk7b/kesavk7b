@@ -28,7 +28,7 @@
 <tr>
 <td width="60%">
 
-- 👋 Hi, I'm **Kesava Bharathi**
+- 👋 Hi, I'm **Kesavabharathi**
 - 💼 Full Stack Developer with **3 years** of professional experience
 - 🌐 Passionate about building modern, responsive web applications
 - ⚡ I love solving problems and creating useful digital products
