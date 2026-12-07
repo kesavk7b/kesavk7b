@@ -42,7 +42,7 @@
 const kesava = {
   role: "Full Stack Developer",
   experience: "3+ years",
-  location: "Chennai, India 🇮🇳",
+  location: "Salem, India 🇮🇳",
   focus: ["Web Apps", "Clean UI", "Performance"],
   currentlyLearning: "Something new every day",
   openToWork: true,
