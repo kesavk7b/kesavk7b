@@ -5,7 +5,7 @@
 <!-- TYPING ANIMATION -->
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kesava+Bharathi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Frontend+Developer+%E2%9C%A8;Always+Learning+Something+New+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%F0%9F%92%A1" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kesavabharathi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Frontend+Developer+%E2%9C%A8;Always+Learning+Something+New+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%F0%9F%92%A1" alt="Typing Animation" />
 </p>
 
 <h2 align="center">💻 Full Stack Developer | Student | Tech Enthusiast</h2>
@@ -15,7 +15,7 @@
 </p>
 
 🚀 About Me
-👋 Hi, I'm Kesava Bharathi.
+👋 Hi, I'm Kesavabharathi.
 🎓 Student and self-taught developer.
 💻 Passionate about Full Stack Web Development.
 🌱 Currently learning and improving my development skills.
